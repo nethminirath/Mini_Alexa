@@ -1,0 +1,134 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+  background: #0e1223;
+  color: #e5e9f0;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.app-shell {
+  width: min(100%, 760px);
+  background: rgba(18, 24, 45, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+}
+header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+header p {
+  margin: 0;
+  color: #9bb1d4;
+}
+.controls,
+.status-panel,
+.manual-entry {
+  margin-top: 20px;
+}
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: white;
+}
+button.primary {
+  background: linear-gradient(135deg, #5b8cff, #1db7ff);
+}
+button.secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: #cbd5f5;
+  margin-left: 12px;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.status-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.status {
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  color: #cbd5f5;
+}
+.chat-panel {
+  margin-top: 18px;
+  min-height: 260px;
+}
+.chat-log {
+  display: grid;
+  gap: 14px;
+}
+.message {
+  padding: 16px;
+  border-radius: 20px;
+  max-width: 90%;
+  line-height: 1.6;
+}
+.message.user {
+  background: rgba(94, 129, 255, 0.18);
+  justify-self: end;
+}
+.message.assistant {
+  background: rgba(255, 255, 255, 0.08);
+}
+.manual-entry label {
+  display: block;
+  margin-bottom: 10px;
+  color: #94a3b8;
+}
+.manual-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+.manual-row input {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(255, 255, 255, 0.05);
+  color: #e2e8f0;
+  border-radius: 16px;
+  padding: 14px 16px;
+  font-size: 1rem;
+}
+.manual-row input:focus {
+  outline: 2px solid rgba(59, 130, 246, 0.5);
+}
+.help-text {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.help-text code {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 4px 8px;
+  border-radius: 12px;
+  color: #e2e8f0;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 20px;
+  }
+  .manual-row {
+    grid-template-columns: 1fr;
+  }
+  button.secondary {
+    margin-left: 0;
+  }
+}

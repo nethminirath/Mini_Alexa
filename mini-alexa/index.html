@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Alexa</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>Mini Alexa</h1>
+      <p>Speak to the assistant and get a spoken response.</p>
+    </header>
+
+    <section class="controls">
+      <button id="startBtn" class="primary">Start Listening</button>
+      <button id="stopBtn" class="secondary" disabled>Stop Listening</button>
+      <button id="resetBtn" class="secondary">Clear Chat</button>
+    </section>
+
+    <section class="status-panel">
+      <div id="status" class="status">Ready to listen.</div>
+      <div class="toggle-row">
+        <label>
+          <input type="checkbox" id="ttsEnabled" checked /> Text-to-speech enabled
+        </label>
+      </div>
+    </section>
+
+    <section class="chat-panel" aria-live="polite">
+      <div id="chatLog" class="chat-log"></div>
+    </section>
+
+    <section class="manual-entry">
+      <label for="manualInput">Type a prompt:</label>
+      <div class="manual-row">
+        <input id="manualInput" type="text" placeholder="Ask the assistant..." />
+        <button id="sendBtn" class="primary">Send</button>
+      </div>
+      <p class="help-text">Tip: teach me new answers with <code>teach: question = answer</code>.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

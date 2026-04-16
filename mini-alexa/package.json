@@ -1,0 +1,12 @@
+{
+  "name": "mini-alexa",
+  "version": "1.0.0",
+  "description": "A mini browser voice assistant using the Web Speech API.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve . -l 3000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
